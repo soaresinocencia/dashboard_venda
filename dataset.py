@@ -1,5 +1,5 @@
 import json
-import pandas as pd
+import pandas as pd # pyright: ignore[reportMissingModuleSource]
 
 file = open('dados/vendas.json')
 data = json.load(file)

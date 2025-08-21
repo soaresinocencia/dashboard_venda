@@ -1,6 +1,6 @@
 from dataset import df
-import pandas as pd
-import streamlit as st
+import pandas as pd # type: ignore
+import streamlit as st # pyright: ignore[reportMissingImports]
 import time
 
 def format_number(value, prefix = ''):

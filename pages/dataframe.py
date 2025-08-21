@@ -1,4 +1,4 @@
-import streamlit as st
+import streamlit as st # type: ignore
 from dataset import df
 from utils import convert_csv, mensagem_sucesso
 
